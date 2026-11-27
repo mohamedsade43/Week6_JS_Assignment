@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catch the Stars</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <header>
+            <h1>⭐ Catch the Stars</h1>
+            <p>Catch 10 stars to win!</p>
+        </header>
+
+        <div class="score-board">
+            <div>
+                <h3>Score</h3>
+                <p id="score">0</p>
+            </div>
+
+            <div>
+                <h3>Missed</h3>
+                <p id="missed">0 / 3</p>
+            </div>
+
+            <div>
+                <h3>Target</h3>
+                <p>10</p>
+            </div>
+        </div>
+
+        <div class="game-area">
+            <canvas id="gameCanvas" width="600" height="400"></canvas>
+
+            <div id="game-message" class="game-message">
+                <h2>Ready to Play?</h2>
+                <p>Catch the falling stars!</p>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="start-btn">Start Game</button>
+            <button id="restart-btn">Restart</button>
+        </div>
+
+        <div class="mobile-controls">
+            <button id="left-btn">⬅️</button>
+            <button id="right-btn">➡️</button>
+        </div>
+
+        <p class="instructions">
+            Desktop: Use ← → or A and D keys.<br>
+            Mobile: Use the buttons or drag inside the game.
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
